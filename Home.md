@@ -1,3 +1,4 @@
+[[_TOC_]]
 # dos-font-utils
 Old font utils written in the late 1990s in BASIC for DOS (now rewritten in FreeBASIC). Published under the [Apache 2](/LICENSE) license at http://github.com/twardoch . (This is a test wiki. This is a test 2.)
 
