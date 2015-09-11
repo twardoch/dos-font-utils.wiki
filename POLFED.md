@@ -6,7 +6,7 @@ Opens and saves a simple bitmap format: depending on file extension, each glyph 
 
 I wrote the editor in 1994 because I thought I needed a Cyrillic font for my DOS. I didn’t have one, so I decided to make such a Cyrillic DOS font myself. Since I didn’t have a suitable editor, I wrote one. Once I finished writing the editor, I no longer needed the Cyrillic font, so I never made any single font with the app. I’m publishing the app here for no other reason than my vanity and nostalgia. :) 
 
-![alt text](https://github.com/twardoch/dos-font-utils/blob/master/POLFED/POLFED32.GIF)
+![alt text](img/POLFED32.GIF)
 
 Usage:
 ```
