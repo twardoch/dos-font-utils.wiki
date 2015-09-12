@@ -1,5 +1,5 @@
 ---
-title: hhh
+title: This is a special note
 ---
 
 Welcome to Texts!
