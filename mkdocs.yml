@@ -1,5 +1,5 @@
-site_name: MkLorum
+site_name: DOS Font Utils
 pages:
-- Home: index.md
-- About: about.md
+- Home: Home.md
+- About: index.md
 theme: readthedocs
