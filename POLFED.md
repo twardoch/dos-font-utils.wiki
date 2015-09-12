@@ -1,9 +1,4 @@
-<<<<<<< HEAD
-POLFED32.EXE
-============
-=======
 # POLFED32.EXE (43)
->>>>>>> origin/master
 
 **Bitmap screen font editor for DOS text-mode fonts.**
 
